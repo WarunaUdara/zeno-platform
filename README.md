@@ -55,6 +55,12 @@ ten seats should not have to hand one code around at the door.
 
 ## Architecture
 
+https://github.com/user-attachments/assets/7cdb2775-8924-4ec5-85f6-55fdbda30217
+
+A 48-second walkthrough of the deployed path: the web tier, the API that is the
+only writer of inventory, the expiry worker on its own schedule, and the
+saturation test behind the invariant.
+
 ```mermaid
 flowchart LR
     web["Next.js web tier<br/>the only public surface"]
